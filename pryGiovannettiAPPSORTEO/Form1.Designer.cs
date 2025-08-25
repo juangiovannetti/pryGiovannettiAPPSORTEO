@@ -55,12 +55,13 @@
             // 
             // btnRegistrar
             // 
+            btnRegistrar.BackColor = SystemColors.AppWorkspace;
             btnRegistrar.Location = new Point(298, 269);
             btnRegistrar.Name = "btnRegistrar";
             btnRegistrar.Size = new Size(124, 35);
             btnRegistrar.TabIndex = 3;
             btnRegistrar.Text = "Registrar";
-            btnRegistrar.UseVisualStyleBackColor = true;
+            btnRegistrar.UseVisualStyleBackColor = false;
             btnRegistrar.Click += button1_Click;
             // 
             // lblFechaDelSorteo
@@ -109,6 +110,7 @@
             Controls.Add(lblNombreSorteo);
             Name = "Form1";
             Text = "Form1";
+            Load += Form1_Load;
             ResumeLayout(false);
             PerformLayout();
         }
