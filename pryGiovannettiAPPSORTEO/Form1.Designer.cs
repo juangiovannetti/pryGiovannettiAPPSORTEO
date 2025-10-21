@@ -1,6 +1,6 @@
 ﻿namespace pryGiovannettiAPPSORTEO
 {
-    partial class Form1
+    partial class FrmRegistro
     {
         /// <summary>
         ///  Required designer variable.
@@ -40,66 +40,77 @@
             // lblNombreSorteo
             // 
             lblNombreSorteo.AutoSize = true;
-            lblNombreSorteo.Location = new Point(72, 84);
+            lblNombreSorteo.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblNombreSorteo.Location = new Point(17, 42);
             lblNombreSorteo.Name = "lblNombreSorteo";
-            lblNombreSorteo.Size = new Size(106, 15);
+            lblNombreSorteo.Size = new Size(166, 23);
             lblNombreSorteo.TabIndex = 0;
-            lblNombreSorteo.Text = "Nombre del sorteo";
+            lblNombreSorteo.Text = "Nombre Del Sorteo";
             // 
             // textBox1
             // 
-            textBox1.Location = new Point(222, 206);
+            textBox1.Location = new Point(238, 160);
+            textBox1.Margin = new Padding(3, 4, 3, 4);
             textBox1.Name = "textBox1";
-            textBox1.Size = new Size(100, 23);
+            textBox1.Size = new Size(114, 27);
             textBox1.TabIndex = 1;
             // 
             // btnRegistrar
             // 
-            btnRegistrar.Location = new Point(298, 269);
+            btnRegistrar.BackColor = SystemColors.ActiveCaptionText;
+            btnRegistrar.Font = new Font("Segoe UI", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnRegistrar.ForeColor = Color.White;
+            btnRegistrar.Location = new Point(222, 233);
+            btnRegistrar.Margin = new Padding(3, 4, 3, 4);
             btnRegistrar.Name = "btnRegistrar";
-            btnRegistrar.Size = new Size(124, 35);
+            btnRegistrar.Size = new Size(130, 41);
             btnRegistrar.TabIndex = 3;
             btnRegistrar.Text = "Registrar";
-            btnRegistrar.UseVisualStyleBackColor = true;
+            btnRegistrar.UseVisualStyleBackColor = false;
             btnRegistrar.Click += button1_Click;
             // 
             // lblFechaDelSorteo
             // 
             lblFechaDelSorteo.AutoSize = true;
-            lblFechaDelSorteo.Location = new Point(72, 144);
+            lblFechaDelSorteo.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblFechaDelSorteo.Location = new Point(17, 104);
             lblFechaDelSorteo.Name = "lblFechaDelSorteo";
-            lblFechaDelSorteo.Size = new Size(93, 15);
+            lblFechaDelSorteo.Size = new Size(145, 23);
             lblFechaDelSorteo.TabIndex = 4;
-            lblFechaDelSorteo.Text = "Fecha del sorteo";
+            lblFechaDelSorteo.Text = "Fecha Del Sorteo";
             // 
             // lblCantidadPrticipantes
             // 
             lblCantidadPrticipantes.AutoSize = true;
-            lblCantidadPrticipantes.Location = new Point(72, 206);
+            lblCantidadPrticipantes.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblCantidadPrticipantes.Location = new Point(17, 160);
             lblCantidadPrticipantes.Name = "lblCantidadPrticipantes";
-            lblCantidadPrticipantes.Size = new Size(142, 15);
+            lblCantidadPrticipantes.Size = new Size(197, 23);
             lblCantidadPrticipantes.TabIndex = 5;
-            lblCantidadPrticipantes.Text = "Cantidad de participantes";
+            lblCantidadPrticipantes.Text = "Cantidad  Participantes";
             // 
             // textBox3
             // 
-            textBox3.Location = new Point(222, 84);
+            textBox3.Location = new Point(205, 42);
+            textBox3.Margin = new Padding(3, 4, 3, 4);
             textBox3.Name = "textBox3";
-            textBox3.Size = new Size(200, 23);
+            textBox3.Size = new Size(147, 27);
             textBox3.TabIndex = 7;
             // 
             // dateTimePicker1
             // 
-            dateTimePicker1.Location = new Point(222, 144);
+            dateTimePicker1.Format = DateTimePickerFormat.Short;
+            dateTimePicker1.Location = new Point(205, 104);
+            dateTimePicker1.Margin = new Padding(3, 4, 3, 4);
             dateTimePicker1.Name = "dateTimePicker1";
-            dateTimePicker1.Size = new Size(200, 23);
+            dateTimePicker1.Size = new Size(147, 27);
             dateTimePicker1.TabIndex = 8;
             // 
-            // Form1
+            // FrmRegistro
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(379, 334);
             Controls.Add(dateTimePicker1);
             Controls.Add(textBox3);
             Controls.Add(lblCantidadPrticipantes);
@@ -107,8 +118,9 @@
             Controls.Add(btnRegistrar);
             Controls.Add(textBox1);
             Controls.Add(lblNombreSorteo);
-            Name = "Form1";
-            Text = "Form1";
+            Margin = new Padding(3, 4, 3, 4);
+            Name = "FrmRegistro";
+            Text = "APP SORTEO";
             ResumeLayout(false);
             PerformLayout();
         }
